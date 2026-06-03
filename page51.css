@@ -1,0 +1,203 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    height: 100vh;
+    background-color: #69a7f828; /* Прибрали 83 наприкінці */
+}
+
+.back-arrow {
+    position: absolute;
+    top: 5px;
+    left: 20px;
+    font-size: 60px;
+    
+    /* Змінюємо товщину на мінімальну */
+    font-weight: 100; 
+    
+    /* Використовуємо шрифти, де символи тонші */
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    
+    color: #03abda;
+    text-decoration: none;
+    z-index: 2000;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.back-arrow:hover {
+    color: #068fb4;
+}
+
+/* Бічна панель */
+.sidebar {
+    width: 300px;
+    background: #ffffff;
+    padding: 30px 20px;
+    box-shadow: 2px 0 10px rgba(62, 102, 233, 0.308);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 10;
+}
+
+/* Кнопки завантаження */
+.custom-file-upload {
+    display: block;
+    padding: 12px;
+    background: #03abda;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 80px;
+}
+
+.custom-file-upload:hover { background: #0288ad; }
+.logo-upload {
+    margin-top: 10px;
+    background: #03abda; }
+
+.logo-upload:hover { background: #0288ad; }
+input[type="file"] { display: none; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.canvas-wrapper {
+    position: relative;
+    background: white;
+    line-height: 0;
+    border-radius: 4px;
+
+    /* Багатошаровий туман:
+       1-ша тінь: чітка межа біля полотна
+       2-га тінь: середнє розмиття
+       3-тя тінь: величезний м'який туман (150px)
+    */
+    box-shadow: 
+        0 0 20px rgb(255, 255, 255), 
+        0 0 60px rgb(255, 255, 255), 
+        0 0 150px 40px rgb(255, 255, 255);
+
+    max-width: 90%;
+    max-height: 85vh;
+    transition: box-shadow 0.5s ease;
+}
+.main-editor {
+    flex-grow: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+    
+    background-color: transparent; 
+}
+
+canvas {
+    max-width: 100%;
+    max-height: 80vh;
+    cursor: crosshair;
+}
+
+
+
+
+
+
+
+
+
+
+
+#hintText {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #888;
+}
+
+/* Повзунки */
+.controls-group { margin-top: 0px; }
+.control { margin-bottom: 15px; }
+.control label { display: block; margin-bottom: 5px; font-size: 14px; }
+.control input { width: 100%; }
+
+.save-button {
+    width: 100%;
+    padding: 15px;
+    background: #0288ad;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.save-button:hover { background: #03abda; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.control input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 8px;
+    /* Градієнт, який ми будемо змінювати через JS */
+    background: linear-gradient(to right, #03abda 0%, #03abda 20%, #e9f0e4 20%, #e9f0e4 100%);
+    border-radius: 5px;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Кружечок для Chrome/Safari */
+.control input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #03abda;
+    border-radius: 50%;
+    border: 2px solid white; /* Біла обводка, щоб він виділявся */
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Для Firefox (тут працює простіше) */
+.control input[type="range"]::-moz-range-progress {
+    background-color: #03abda;
+    height: 8px;
+}
+
+.control input[type="range"]::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #03abda;
+    border-radius: 50%;
+    border: none;
+}

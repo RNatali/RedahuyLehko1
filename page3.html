@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="page31.css">
+    <title>Олівець — Редактор</title>
+</head>
+<body>
+    <a class="back-arrow" href="page0.html">←</a> 
+
+    <label for="imageLoader" class="custom-file-upload">
+        <span></span> Вибрати зображення
+    </label>
+    <input type="file" id="imageLoader" name="imageLoader" style="display: none;"/> 
+
+    <div class="app-container">
+        
+        <div class="canvas-container">
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div class="controls-panel">
+            <div class="tool-settings">
+                <div class="color-picker-wrapper">
+                    <input type="color" id="colorPicker" value="#03abda"/>
+                </div>
+                <div class="pen-size-wrapper">
+                    <label for="penSize">Розмір: <span id="sizeValue">3</span>px</label>
+                    <input type="range" id="penSize" min="1" max="25" value="3"/>
+                </div>
+            </div>
+
+            <div class="button-grid">
+                <button id="selectMode" class="tool-button" title="Виділити фігуру">✨ Виділити</button>
+                <button id="drawMode" class="tool-button" title="Малювати олівцем">✏️ Малювати</button>
+                <button id="eraseMode" class="tool-button" title="Гумка">🧽 Гумка</button>
+                <button id="clearCanvas" class="tool-button danger-button" title="Очистити все">🗑️ Очистити</button>
+                
+                <button id="addRectangle" class="tool-button shape-btn">⬛ Квадрат</button>
+                <button id="addCircle" class="tool-button shape-btn">⚪ Коло</button>
+                <button id="addLine" class="tool-button shape-btn">➖ Лінія</button>
+                <button id="addTriangle" class="tool-button shape-btn">▲ Трикутник</button>
+            </div>
+
+            <button id="download" class="action-button blue-button">Зберегти результат</button>
+        </div>
+    </div>
+    
+    <div class="image-container">
+        <img src="pen.png" alt="Arrow Design" class="corner-image">
+    </div>
+
+    <div id="editPanel" class="shape-edit-panel" style="display: none;">
+        <span>Редагувати:</span>
+        <input type="color" id="editColorPicker">
+        <button id="deleteShapeBtn">❌ Видалити</button>
+    </div>
+
+    <script src="page32.js"></script>
+</body>
+</html>

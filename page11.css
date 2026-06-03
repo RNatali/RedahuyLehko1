@@ -1,0 +1,175 @@
+body {
+    background-color: #69a7f828;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+.back-arrow {
+    position: absolute;
+    top: 5px;
+    left: 20px;
+    font-size: 60px;
+    font-weight: bold;
+    color: #03abda;
+    text-decoration: none;
+}
+
+.back-arrow:hover {
+    color: #068fb4;
+}
+
+
+
+
+
+.crop-container {
+    border: 2px solid #5fdfffa1;
+    width: 500px;
+    height: 400px;
+    overflow: hidden;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+
+
+#image {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: 0 auto;
+}
+.image-container {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    z-index: 1000;
+}
+.corner-image {
+    width: 300px;
+    height: auto;
+}
+input[type="file"] {
+    display: none;
+}
+
+
+.label-container {
+    position: absolute;
+    top: 40%; 
+    margin-left: -950px; 
+    transform: translateY(20%); 
+
+}
+label {
+    display: inline-block;
+    padding: 15px;
+    background-color: #03abda;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+label:hover {
+    background-color: #068fb4;
+}
+
+
+
+
+button {
+    width: auto; 
+    min-width: 150px; 
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    
+}
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+
+
+
+#downloadButton {
+    width: 210px; 
+    background-color: #068fb4;
+    display: none; 
+}
+
+#downloadButton:hover {
+    background-color: #03abda;
+}
+
+
+
+.cropper-bg {
+    background: none !important; 
+}
+.crop-container {
+    top: -15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border: 2px solid #03abda !important;
+    margin-bottom: 20px;
+    position: relative;
+}
+.cropper-point {
+    width: 16px !important;
+    height: 16px !important;
+    background-color: #068fb4 !important;
+}
+
+
+
+
+
+
+
+#autoCropDoubleButton {
+    background-color: #0c7e9e;
+    color: #ffffff;
+}
+
+#autoCropDoubleButton:hover {
+    background-color: #068fb4;
+}
+
+/* Стилі для нової кнопки */
+#setAspectRatioButton {
+    background-color: #129dc4; 
+}
+
+#setAspectRatioButton:hover {
+    background-color: #068fb4;
+}
+#cropButton {
+    background-color: #03abda;
+}
+
+#cropButton:hover {
+    background-color: #068fb4;
+}
+

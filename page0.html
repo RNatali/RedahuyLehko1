@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <link rel="icon" href="logo.png" type="image/png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>РедагуйЛегко</title>
+    <link rel="stylesheet" href="page01.css">
+
+</head>
+
+<body>
+    <header>
+        
+        <div class="menu">
+            <span class="menu-title">РедагуйЛегко</span> 
+
+            <button class="menu-button" onclick="showModal('contacts')">Контакти</button>
+            <button class="menu-button" onclick="showModal('about')">Про нас</button>
+        </div>
+        <div class="logo-section">
+            <img src="logo.png" alt="Лого" class="logo">
+            <img src="foto.png" alt="Квітка" class="flower">
+        </div>
+        <h1>Безкоштовний</h1>
+        <h2>фоторедактор онлайн</h2>
+        <div class="editor-options">
+            <a href="page1.html"><button class="button">Обрізати</button></a>
+            <a href="page2.html"><button class="button">Додати ефект</button></a>
+            <a href="page3.html"><button class="button">Олівець</button></a>
+            <a href="page4.html"><button class="button">Додати текст</button></a>
+            <a href="page5.html"><button class="button">Додати логотип</button></a>
+        </div>
+    </header>
+
+    <div id="contacts" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="hideModal('contacts')">&times;</span>
+            <p> Телефони:</p><p>+380123456789</p> <p>+380145332155</p> <p>+380135871345</p> <p>Email:</p><p>editease@gmail.com</p></p>
+        </div>
+    </div>
+
+    <div id="about" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="hideModal('about')">&times;</span>
+            <p> Наш сервіс — це зручний онлайн-інструмент для редагування зображень. Ви можете легко обрізати фото, додавати текст, застосовувати ефекти та малювати прямо на зображенні. Простий інтерфейс і широкі можливості допоможуть створити унікальні візуальні матеріали без спеціальних навичок.</p><p>Спробуйте вже зараз!</p>
+        </div>
+    </div>
+    <script src="page02.js"></script>
+
+</body>
+</html>

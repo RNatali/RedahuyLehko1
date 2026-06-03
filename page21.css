@@ -1,0 +1,273 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #69a7f828;
+    position: relative;
+}
+
+.back-arrow {
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    font-size: 60px;
+    font-weight: bold; 
+    color: #03abda;
+    text-decoration: none;
+}
+
+.back-arrow:hover {
+    color: #068fb4; 
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.effects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.effects-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    margin-top: 50px;
+}
+
+.control-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+button {
+    margin: 5px;
+    padding: 10px 30px;
+    background-color: #03abda;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    min-width: 160px;
+}
+
+button:hover {
+    background-color: #0496c7;
+    box-shadow: 0 4px 8px rgba(3, 171, 218, 0.3);
+}
+
+.download-button {
+    background-color: #068fb4; 
+    color: white;
+}
+
+.download-button:hover {
+    background-color: #03abda; 
+}
+
+.clear-button {
+    background-color: #6a858b;
+}
+
+.clear-button:hover {
+    background-color: #445558;
+}
+
+
+/* Основна обгортка для пікселізації */
+.pixel-wrapper {
+    display: none; 
+    flex-direction: column;
+    background-color: #03abda;
+    border-radius: 8px;
+    vertical-align: top;
+    min-width: 130px; /* Узгоджено зі зменшеними кнопками */
+    overflow: hidden;
+    margin: 5px;
+}
+
+/* Сама кнопка всередині (верхня частина) */
+#pixelateButton {
+    margin: 0 !important;
+    padding: 6px 10px !important; /* Значно зменшено висоту */
+    border-radius: 0 !important;
+    width: 100%;
+    min-width: 100% !important;
+    font-size: 13px !important; /* Трохи менший шрифт для економії місця */
+    background-color: transparent;
+}
+
+/* Контейнер для повзунка (нижня частина) */
+#pixelSliderContainer {
+    padding: 2px 8px 8px 8px; /* Мінімізовано відступи */
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Текст "Розмір: 8" */
+#pixelSliderLabel {
+    color: white;
+    font-size: 10px; /* Маленький текст підказки */
+    display: block;
+    margin-bottom: 2px;
+}
+
+/* Сам повзунок */
+#pixelSlider {
+    width: 100%;
+    height: 4px; /* Тонша лінія повзунка */
+    accent-color: #ffffff;
+    cursor: pointer;
+}
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
+#sliderContainer{
+    position: fixed;
+    right: 60px;
+    top: 340px;
+    transform: translateY(-50%);
+    padding: 20px;
+    z-index: 1001;
+}
+#blurSlider {
+    width: 300px;
+    margin-top: 10px;
+}
+
+#sliderLabel {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+}
+
+#effectSlider {
+    width: 150px;
+    margin-top: 5px;
+    accent-color: #03abda;
+}
+
+
+
+
+
+
+
+
+#uploadButton {
+    background-color: #03abda;
+    font-size: 18px;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#uploadButton:hover {
+    background-color: #068fb4;
+}
+
+#selectedImage {
+    max-width: 600px;
+    max-height: 400px;
+    width: auto;
+    height: auto;
+    margin-right: 300px; 
+    margin-left: 300px;
+    margin-bottom: 50px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    object-fit: contain;
+    margin-top: 30px; 
+    /* Додаємо рамку */
+    border: 2px solid #03abda !important;
+
+}
+
+@keyframes moveLeft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-600px); 
+    }
+}
+
+button.moved {
+    animation: moveLeft 0.5s forwards; 
+    position: absolute; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    top: 260px; 
+}
+
+img { 
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+    max-width: 500px; 
+}
+
+.image-containere {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 999;
+    pointer-events: none;
+}
+
+.corner-imagee {
+    width: 300px;  
+    height: auto;
+    opacity: 0.8;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+.image-container {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    z-index: 999;
+    pointer-events: none;
+}
+
+.corner-image {
+    width: 300px;  
+    height: auto;
+    opacity: 0.8;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+
+
+#imageText {
+    font-size: 12px; 
+    color: #555; 
+    text-align: center; 
+    margin-top: 5px; 
+    font-style: italic;
+}
+
+#imageText {
+    font-size: 12px; 
+    color: #555; 
+    text-align: center; 
+    margin-top: -40px; 
+    font-style: italic;
+} 

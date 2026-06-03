@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="page41.css"> 
+</head>
+<body>
+    <a class="back-arrow" href="page0.html">←</a> 
+
+    <label for="imageLoader" class="file-label">Вибрати зображення</label>
+    <input type="file" id="imageLoader" accept="image/*" style="display:none;" />
+     
+    <canvas id="imageCanvas" width="600" height="400"></canvas>
+    
+    <div class="main-controls">
+        <label for="textColor">Колір:</label>
+        <input type="color" id="textColor" value="#000000">
+        
+        <label for="fontSelect">Шрифт:</label>
+        <select id="fontSelect">
+            <option value="Arial">Arial</option>
+            <option value="Times New Roman">Times New Roman</option>
+            <option value="Courier New">Courier New</option>
+            <option value="Georgia">Georgia</option>
+            <option value="Verdana">Verdana</option>
+            <option value="Comic Sans MS">Comic Sans MS</option>
+            <option value="Impact">Impact</option>
+            <option value="Trebuchet MS">Trebuchet MS</option>
+        </select>
+        
+        <label for="sizeControl">Розмір:</label>
+        <input type="range" id="sizeControl" min="10" max="700" value="20">
+    </div>
+
+    <div class="action-buttons">
+        <button onclick="clearCanvas()">Очистити</button>
+        <button id="downloadImage" onclick="downloadImage()">Зберегти зображення</button>
+    </div>
+    
+    <div class="image-container">
+        <img src="text.png" alt="Arrow Design" class="corner-image">
+    </div>
+    
+    <script src="page42.js"></script> 
+</body>
+</html>

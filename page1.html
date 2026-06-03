@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обрізання Фото</title>
+    <link rel="stylesheet" href="page11.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.12/cropper.min.css">
+</head>
+<body>
+    <a class="back-arrow" href="javascript:void(0);" onclick="window.history.back()">←</a>
+      
+    <div class="label-container">
+        <input type="file" id="inputImage" accept="image/*">
+        <label for="inputImage">Вибрати зображення</label>
+    </div>
+
+    <div class="crop-container">
+        <img id="image" src="" alt="">
+    </div>
+
+   <div class="button-container">
+    <button id="autoCropDoubleButton">2540 x 1428</button>
+    <button id="setAspectRatioButton">1270 х 714</button>
+    <button id="cropButton">Обрізати</button>    
+    <button id="downloadButton" style="display: none;">Зберегти зображення</button>
+</div>
+ 
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.12/cropper.min.js"></script>
+    <script src="page12.js"></script>
+
+    <div class="image-container">
+        <img src="scissors.png" alt="Arrow Design" class="corner-image">
+    </div>
+</body>
+</html>

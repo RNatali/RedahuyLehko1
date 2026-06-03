@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ефекти для зображень</title>
+    <link rel="stylesheet" href="page21.css">
+</head>
+<body>
+    <a href="page0.html" class="back-arrow">&#8592;</a> 
+
+    <div class="container">
+        <button id="uploadButton">Вибрати зображення</button>
+        <input type="file" id="fileInput" accept="image/*" style="display: none;">
+        <img id="selectedImage" src="image.png" alt="Вибране зображення" style="display: none;">
+        <p id="imageText" style="display: none;">"Утримуйте зображення, щоб побачити оригінал."</p>
+
+        <div class="effects-grid" style="display: none;" id="effectsGrid">
+            <div class="effects-row">
+    <button id="grayscaleButton">Чорно-білий ефект</button>
+    <button id="saturateButton">Яскравий ефект</button>
+    <button id="grainButton">Зернистість</button>
+
+    <div id="pixelWrapper" class="pixel-wrapper" style="display: none;">
+        <button id="pixelateButton">Пікселізація</button>
+        <div id="pixelSliderContainer">
+            <label id="pixelSliderLabel" style="color: white; font-size: 11px;"></label>
+            <input type="range" id="pixelSlider" min="2" max="50" value="8">
+        </div>
+    </div>
+
+    <button id="darkenButton">Затемнення</button>
+    <button id="brightenButton">Освітлення</button>
+</div>
+            <div class="control-row">
+                <button id="clearEffectButton" class="clear-button">Очистити ефект</button>
+                <button id="downloadButton" class="download-button">Зберегти зображення</button>
+            </div>
+        </div>
+
+        <div id="sliderContainer" style="display: none;">
+            <label for="effectSlider" id="sliderLabel">Розмитість/Чіткість</label>
+            <input type="range" id="effectSlider" min="-10" max="10" value="0" style="width:200px;">
+        </div>
+    </div>
+
+    <div class="image-container">
+        <img src="angle.png" alt="Arrow Design" class="corner-image">
+    </div>
+    <div class="image-containere">
+        <img src="butterfly.png" alt="Arrow Design" class="corner-imagee">
+    </div>
+
+    <script src="page22.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+body {
+    background-color: #69a7f828; 
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.logo-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px; 
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 500px; 
+    height: auto;
+    border-radius: 10px;
+    margin-left: -150px; 
+
+}
+
+h1 {
+    font-size: 45px;
+    color: #000000ea;
+    margin-bottom: 20px;
+    text-align: left; 
+    margin-left: 50px; 
+    margin-top: -150px; 
+    font-family: 'Roboto', sans-serif; 
+}
+
+h2 {
+    font-size: 45px;
+    color:#000000ea;
+    margin-bottom: 20px;
+    text-align: left; 
+    margin-left: 50px;
+    margin-top: -20px; 
+    font-family: 'Roboto', sans-serif; 
+}
+
+.editor-options {
+    display: flex;
+    justify-content: center;
+    gap: 110px;
+    margin-top: 50px;
+}
+
+.button {
+    background-color: #05a7c4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.button:hover {
+    background-color: #008FC7;
+}
+
+
+
+
+.menu {
+    display: flex;
+    justify-content: flex-end; 
+    background-color: #ffffff;
+    padding: 5px 10px; 
+    border-bottom: 2px solid #4ca4f752;
+    margin: 0; 
+    position: fixed; 
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    z-index: 1000; 
+}
+.menu-button {
+    font-size: 15px;
+    color: rgb(79, 78, 82);
+    background-color: #4ca4f700;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 50px;
+    border-radius: 5px;
+    font-weight: bold;
+
+}
+
+
+
+ .modal {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    position: relative; 
+    background-color: white; 
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.close-button {
+    position: absolute; 
+    top: 10px; 
+    right: 10px; 
+    font-size: 24px; 
+    font-weight: bold;
+    color: black; 
+    cursor: pointer;
+    background: none;
+    border: none; 
+}
+
+.close-button:hover {
+    color: red; 
+}
+     
+
+.modal.hidden {
+    display: none;
+}
+
+
+.menu-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 900px;
+    color: #1bbcd8;
+    font-family: 'Roboto', sans-serif; 
+    margin-top: 10px;
+
+}

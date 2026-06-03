@@ -1,0 +1,247 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #69a7f828;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Стрілка назад */
+.back-arrow {
+    position: absolute;
+    top: 5px;
+    left: 20px;
+    font-size: 60px;
+    font-weight: bold;
+    color: #03abda;
+    text-decoration: none;
+}
+.back-arrow:hover {
+    transform: scale(1.1);
+    color: #068fb4;
+}
+
+/* Кнопка завантаження файлу */
+.custom-file-upload {
+    position: absolute;
+    top: 270px;
+    left: 20px;
+    background: #03abda;
+    border: 1px solid #03abda;
+    padding: 8px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: all 0.2s ease;
+    z-index: 10;
+}
+.custom-file-upload:hover {
+    background: #068fb4;
+    border-color: #ffffff;
+}
+
+/* Головний контейнер */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 90%;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Зменшене полотно та його обгортка */
+.canvas-container {
+    position: relative;
+    background: #fafbfc;
+    border: 2px dashed #cbd5e1;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 250px;
+    max-height: 50vh; /* Обмеження висоти для компактності */
+}
+
+#canvas {
+    display: block;
+    max-width: 100%;
+    max-height: 50vh;
+    object-fit: contain;
+    background-color: #ffffff;
+}
+
+/* Панель інструментів */
+.controls-panel {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 15px;
+}
+
+/* Рядок налаштувань (Колір + Розмір) */
+.tool-settings {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.color-picker-wrapper input[type="color"] {
+    -webkit-appearance: none;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.color-picker-wrapper input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+.color-picker-wrapper input[type="color"]::-webkit-color-swatch { border: none; border-radius: 50%; }
+
+.pen-size-wrapper {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+}
+.pen-size-wrapper input[type="range"] {
+    width: 160px;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+/* Компактна сітка кнопок інструментів */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    width: 100%;
+}
+
+.tool-button {
+    background: #f1f5f9;
+    color: #3b322a;
+    border: none;
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.tool-button:hover {
+    background: #e2e8f0;
+}
+.tool-button.active {
+    background: #068fb4;
+    color: #ffffff;
+}
+.danger-button {
+    background: #ffcece;
+    color: #3b322a;
+}
+.danger-button:hover {
+    background: #f8b2b0;
+}
+
+/* Головна кнопка дії */
+.action-button {
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.blue-button {
+    background: #03abda;
+    color: white;
+}
+.blue-button:hover {
+    background: #068fb4;
+}
+
+/* Картинка в кутку */
+.corner-image {
+    position: fixed;
+    bottom: 10px;
+    top: 450px;
+    right: 0px;
+    width: 200px; /* Зменшено, щоб не відволікати */
+    opacity: 1.5;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Панель редагування фігури (спливаюча) */
+.shape-edit-panel {
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    border: 2px solid #03abda;
+    padding: 8px 16px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(3, 171, 218, 0.25);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.shape-edit-panel button {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+}
+.shape-edit-panel button:hover { background: #dc2626; }
+
+
+
+
+
+
+/* Обгортка навколо контейнера з канвасом (якщо у вас її немає, створіть у HTML) */
+.canvas-wrapper {
+    position: relative;
+    width: 500px;         /* Має збігатися з базовою шириною вашого полотна */
+    height: 350px;        /* Має збігатися з базовою висотою вашого полотна */
+    overflow: hidden;     /* ЦЕ НАЙВАЖЛИВІШЕ: все, що виходить за межі 500х350, буде обрізатися */
+    border: 1px solid #ccc; /* Опціонально: рамка, щоб бачити межі полотна */
+    background-color: #f0f0f0; /* Тло за малюнком */
+}
+
+/* Ваш поточний контейнер, який ми масштабуємо через JS */
+.canvas-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
